@@ -21,10 +21,12 @@ modules:
     repos:
       copr:
         - atim/starship
+        - duxlabs/dms
     install:
       packages:
         - micro
         - starship
+        - dms
     remove:
       packages:
         # example: removing firefox (in favor of the flatpak)
